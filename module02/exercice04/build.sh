@@ -1,0 +1,1 @@
+python3 -m pip install --upgrade build && python3 -m build && python3 -m pip install ./dist/my_minipack-0.0.1.tar.gz
