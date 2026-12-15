@@ -1,7 +1,14 @@
 [project]
 name="my_minipack"
 version="0.0.1"
+description="A minimal Python package"
+authors=[{name="Jurol", email="jurol@jurol.com"}]
 requires-python=">=3.11"
+classifiers=[
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Operating System :: OS Independent",
+]
 license="MIT"
 readme="README.md"
 license-files=["LICENSE.md"]
